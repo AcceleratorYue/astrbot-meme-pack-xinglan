@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "xinglan-sticker-pack",
+  "name": "星澜表情包",
+  "version": "1.0.0",
+  "description": "星澜（星海 ミラ / Hoshiumi Mira）的 28 张 Q 版贴纸表情包，二头身比例、透明底、白边贴纸，按 9 个聊天语义类别整理。",
+  "author": "AcceleratorYue",
+  "homepage": "https://github.com/AcceleratorYue/astrbot-meme-pack-xinglan",
+  "license": "素材版权归作者所有，保留所有权利；未经许可不得商用或二次分发。",
+  "tags": [
+    "sticker",
+    "chibi",
+    "anime",
+    "original-character",
+    "xinglan"
+  ],
+  "icon": "previews/cover.png",
+  "previews": [
+    "previews/cover.png",
+    "previews/overview_1.png",
+    "previews/overview_2.png"
+  ],
+  "compat": {
+    "min_plugin_version": "4.0.0"
+  },
+  "categories": {
+    "greeting": {
+      "description": "用于打招呼、报到、回应呼唤、确认收到、道谢等日常应答。"
+    },
+    "happy": {
+      "description": "用于开心、庆祝、夸奖、加油打气、收工道辛苦。"
+    },
+    "affection": {
+      "description": "用于表达喜欢、贴贴、害羞、比心等亲昵互动。"
+    },
+    "confused": {
+      "description": "用于疑惑、没听懂、无语、让对方等一下。"
+    },
+    "sleep": {
+      "description": "用于睡觉、犯困、摸鱼躺平、暂时离线。"
+    },
+    "angry": {
+      "description": "用于生气、抗议、傲娇赌气；不用于真实冲突。"
+    },
+    "sad": {
+      "description": "用于委屈、想哭、示弱求安慰。"
+    },
+    "teasing": {
+      "description": "用于得意、撒娇求助、开溜、俏皮调侃。"
+    },
+    "food": {
+      "description": "用于吃饭、饿了、投喂等吃喝话题。"
+    }
+  }
+}
