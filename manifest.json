@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "xinglan-sticker-pack",
   "name": "星澜表情包",
-  "version": "1.0.0",
-  "description": "星澜（星海 ミラ / Hoshiumi Mira）的 28 张 Q 版贴纸表情包，二头身比例、透明底、白边贴纸，按 9 个聊天语义类别整理。",
+  "version": "1.1.0",
+  "description": "星澜（星海 ミラ / Hoshiumi Mira）的 69 张 Q 版贴纸表情包，二头身比例、透明底、白边贴纸，按 15 个聊天语义类别整理，含 9 张无字反应图与安慰/祝贺/道别/状态等社交动作。",
   "author": "AcceleratorYue",
   "homepage": "https://github.com/AcceleratorYue/astrbot-meme-pack-xinglan",
   "license": "素材版权归作者所有，保留所有权利；未经许可不得商用或二次分发。",
@@ -25,7 +25,7 @@
   },
   "categories": {
     "greeting": {
-      "description": "用于打招呼、报到、回应呼唤、确认收到、道谢等日常应答。"
+      "description": "用于打招呼、报到、回应呼唤、确认收到、道谢、道歉或接下任务。"
     },
     "happy": {
       "description": "用于开心、庆祝、夸奖、加油打气、收工道辛苦。"
@@ -34,22 +34,40 @@
       "description": "用于表达喜欢、贴贴、害羞、比心等亲昵互动。"
     },
     "confused": {
-      "description": "用于疑惑、没听懂、无语、让对方等一下。"
+      "description": "用于疑惑、没听懂、无语、让对方等一下，以及被震到说不出话。"
     },
     "sleep": {
       "description": "用于睡觉、犯困、摸鱼躺平、暂时离线。"
     },
     "angry": {
-      "description": "用于生气、抗议、傲娇赌气；不用于真实冲突。"
+      "description": "用于生气、抗议、傲娇赌气、真不高兴、嫌弃或冷脸；不用于真实冲突。"
     },
     "sad": {
-      "description": "用于委屈、想哭、示弱求安慰。"
+      "description": "用于委屈、想哭、示弱求安慰、失望、心累或快破防。"
     },
     "teasing": {
-      "description": "用于得意、撒娇求助、开溜、俏皮调侃。"
+      "description": "用于得意、撒娇求助、开溜、俏皮调侃、偷瞄吃瓜、指人、复读或装死。"
     },
     "food": {
       "description": "用于吃饭、饿了、投喂等吃喝话题。"
+    },
+    "reaction": {
+      "description": "无字反应图：用眼神和小动作轻轻接话——呆住、轻笑、叹气、歪头、鼓腮、摇尾、打哈欠、蹭靠、眨眼。"
+    },
+    "comfort": {
+      "description": "用于安慰别人：拍拍、抱抱、递纸巾、默默陪着。"
+    },
+    "celebrate": {
+      "description": "用于祝贺别人：撒花、鼓掌、举杯。"
+    },
+    "goodbye": {
+      "description": "用于道别与暂时离开：再见、我先走啦、晚点聊。"
+    },
+    "uneasy": {
+      "description": "用于害怕、尴尬、心虚这类不安的反应。"
+    },
+    "status": {
+      "description": "用于宣告自己的状态：在忙、加班、考试周、生病。"
     }
   }
 }
