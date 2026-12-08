@@ -3,8 +3,8 @@
 星澜（星海 ミラ / Hoshiumi Mira）的 Q 版贴纸表情包，供
 [AstrBot 表情包管理器](https://github.com/anka-afk/astrbot_plugin_meme_manager) 使用。
 
-- **69 张**，1024×1024，RGBA 透明底，白色贴纸描边
-- 二头身 Q 版比例，中文大字文案（其中 10 张为无字反应图）
+- **75 张**，1024×1024，RGBA 透明底，白色贴纸描边
+- 二头身 Q 版比例，中文大字文案（其中 11 张为无字贴纸）
 - 按 **15 个聊天语义分类**整理
 
 ## 安装
@@ -14,7 +14,7 @@
 | 字段 | 填写 |
 | --- | --- |
 | 仓库 | `AcceleratorYue/astrbot-meme-pack-xinglan` |
-| 分支或版本 | `main` 或 `v1.1.0` |
+| 分支或版本 | `main` 或 `v1.2.0` |
 | 子路径 | `.` |
 
 也可以在本仓库 Releases 下载 zip，走「设置中心 → 导入与备份 → 导入表情包压缩包」。
@@ -34,7 +34,7 @@
 | `angry` | 5 | 用于生气、抗议、傲娇赌气、真不高兴、嫌弃或冷脸；不用于真实冲突。 |
 | `sad` | 5 | 用于委屈、想哭、示弱求安慰、失望、心累或快破防。 |
 | `teasing` | 9 | 用于得意、撒娇求助、开溜、俏皮调侃、偷瞄吃瓜、指人、复读或装死。 |
-| `food` | 1 | 用于吃饭、饿了、投喂等吃喝话题。 |
+| `food` | 7 | 用于吃饭、饿了、投喂、干饭、喝东西、吃撑或减肥失败。 |
 | `reaction` | 9 | 无字反应图：用眼神和小动作轻轻接话——呆住、轻笑、叹气、歪头、鼓腮、摇尾、打哈欠、蹭靠、眨眼。 |
 | `comfort` | 4 | 用于安慰别人：拍拍、抱抱、递纸巾、默默陪着。 |
 | `celebrate` | 3 | 用于祝贺别人：撒花、鼓掌、举杯。 |
@@ -89,6 +89,12 @@
 | `teasing` | `memes/teasing/69_fudu.png` |
 | `teasing` | `memes/teasing/70_zhuangsi.png` |
 | `food` | `memes/food/16_ee.png` |
+| `food` | `memes/food/71_ganfanzhong.png` |
+| `food` | `memes/food/72_touweini.png` |
+| `food` | `memes/food/73_haohe.png` |
+| `food` | `memes/food/74_chibuxia.png` |
+| `food` | `memes/food/75_jianfeishibai.png` |
+| `food` | `memes/food/76_zailaiyiawan.png` |
 | `reaction` | `memes/reaction/35_daizhu.png` |
 | `reaction` | `memes/reaction/36_qingxiao.png` |
 | `reaction` | `memes/reaction/37_tanqi.png` |
@@ -121,15 +127,15 @@
 ```
 manifest.json        包元信息与分类表
 memes_data.json      分类描述（兼容旧读取）
-memes/<分类>/        69 张图片
+memes/<分类>/        75 张图片
 previews/            封面与总览图
 ```
 
 ## 版本
 
-- **v1.1.0**（2026-12-08）：28 → 69 张，9 → 15 分类。新增 `reaction` / `comfort` / `celebrate` /
-  `goodbye` / `uneasy` / `status` 六个分类，补强 `angry` / `sad` / `confused` / `teasing` / `greeting`。
-- v1.0.0（2026-12-08）：首版 28 张 / 9 分类。
+- **v1.2.0**（2026-12-08）：69 → 75 张。`food` 从 1 张补到 7 张：干饭中 / 投喂你 / 好喝 / 吃不下 / 减肥失败 / 再来一碗。
+- **v1.1.0**（2026-12-08）：28 → 69 张，9 → 15 分类。新增 reaction / comfort / celebrate / goodbye / uneasy / status，补强 angry / sad / confused / teasing / greeting。
+- **v1.0.0**（2026-12-08）：首版 28 张 / 9 分类。
 
 ## 许可
 

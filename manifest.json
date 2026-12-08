@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "xinglan-sticker-pack",
   "name": "星澜表情包",
-  "version": "1.1.0",
-  "description": "星澜（星海 ミラ / Hoshiumi Mira）的 69 张 Q 版贴纸表情包，二头身比例、透明底、白边贴纸，按 15 个聊天语义类别整理，含 9 张无字反应图与安慰/祝贺/道别/状态等社交动作。",
+  "version": "1.2.0",
+  "description": "星澜（星海 ミラ / Hoshiumi Mira）的 75 张 Q 版贴纸表情包，二头身比例、透明底、白边贴纸，按 15 个聊天语义类别整理，含 11 张无字贴纸与安慰/祝贺/道别/状态等社交动作。",
   "author": "AcceleratorYue",
   "homepage": "https://github.com/AcceleratorYue/astrbot-meme-pack-xinglan",
   "license": "素材版权归作者所有，保留所有权利；未经许可不得商用或二次分发。",
@@ -49,7 +49,7 @@
       "description": "用于得意、撒娇求助、开溜、俏皮调侃、偷瞄吃瓜、指人、复读或装死。"
     },
     "food": {
-      "description": "用于吃饭、饿了、投喂等吃喝话题。"
+      "description": "用于吃饭、饿了、投喂、干饭、喝东西、吃撑或减肥失败。"
     },
     "reaction": {
       "description": "无字反应图：用眼神和小动作轻轻接话——呆住、轻笑、叹气、歪头、鼓腮、摇尾、打哈欠、蹭靠、眨眼。"
